@@ -2,7 +2,7 @@
 
 ## Hardware
 #### Minimal
-**CPU:** Intel® Celeron® J1800 or AMD equivalent (x64)
+**CPU:** Intel® Celeron® J1800 or AMD equivalent (x64)  
 **RAM:** 512mb  
 **Storage:** 200mb Free Space
 
