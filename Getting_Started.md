@@ -1,14 +1,4 @@
-# A little help for you
+# What is this?
 
-## How to install?
-### Follow this steps
-1. Go to [releases page](https://github.com/Sebola3461/osustream/releases)
-2. Select the last tag  
-![Last tag page screenshot](https://media.discordapp.net/attachments/617575468362760203/854435998037442590/unknown.png?width=997&height=473)
-3. Choose the zip file (Compiled) and download
-![Selecting the release](https://media.discordapp.net/attachments/617575468362760203/854436564792115230/unknown.png)
-4. Open the zip file > extract files (extrair arquivos) > extract and go to directory!  
-![](https://media.discordapp.net/attachments/617575468362760203/854437499895545876/unknown.png)  
-![](https://media.discordapp.net/attachments/617575468362760203/854437332382646282/unknown.png)  
-![](https://media.discordapp.net/attachments/617575468362760203/854437974669262948/unknown.png)  
-![](https://media.discordapp.net/attachments/617575468362760203/854438180949590106/unknown.png?width=634&height=473)  
+Osu!Stream is a bot to interact with ur game and twitch chat. You can send beatmaps info and others infos in your chat with commands!
+learn more about commands in [commands wiki.](https://github.com/Sebola3461/osustream/wiki/Commands/)
